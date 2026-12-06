@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What has a bed that you canât sleep in? A river.
+> I met this girl on a dating site and, I don't know, we just clicked.
 
 <!-- END -->
 
