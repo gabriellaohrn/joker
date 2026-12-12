@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> No matter how kind you are, German children are kinder.
+> Where do hamburgers go to dance? The meat-ball.
 
 <!-- END -->
 
