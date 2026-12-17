@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Iâm on a whiskey diet. Iâve lost three days already.
+> An apple a day keeps the bullies away. If you throw it hard enough.
 
 <!-- END -->
 
