@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> The other day I was listening to a song about superglue, itâs been stuck in my head ever since.
+> Iâm on a whiskey diet. Iâve lost three days already.
 
 <!-- END -->
 
