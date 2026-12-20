@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> My boss told me to have a good day... so I went home.
+> I went to the doctor today and he told me I had type A blood but it was a type O.
 
 <!-- END -->
 
