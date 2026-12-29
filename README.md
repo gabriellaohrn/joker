@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Where do young cows eat lunch? In the calf-ateria.
+> Did you hear the joke about the wandering nun? She was a roman catholic.
 
 <!-- END -->
 
