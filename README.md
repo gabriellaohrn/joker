@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Where did you learn to make ice cream? Sunday school.
+> Where do young cows eat lunch? In the calf-ateria.
 
 <!-- END -->
 
