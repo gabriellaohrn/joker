@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Waking up this morning was an eye-opening experience.
+> "I'll call you later." Don't call me later, call me Dad.
 
 <!-- END -->
 
