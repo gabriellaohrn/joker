@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> I don't trust stairs. They're always up to something.
+> I decided to sell my Hooverâ¦ well it was just collecting dust.
 
 <!-- END -->
 
