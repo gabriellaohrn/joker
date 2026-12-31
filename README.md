@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> If two vegans are having an argument, is it still considered beef?
+> I couldn't figure out how the seat belt worked. Then it just clicked.
 
 <!-- END -->
 
